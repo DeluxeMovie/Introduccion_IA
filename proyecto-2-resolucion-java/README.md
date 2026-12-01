@@ -1,5 +1,7 @@
 # ⚖️ Proyecto 2 — Inferencia por resolución
 
+**🇨🇴 Español** · [🇬🇧 English](README.en.md)
+
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![IA](https://img.shields.io/badge/IA-L%C3%B3gica_de_primer_orden-8A2BE2?style=flat-square)
 

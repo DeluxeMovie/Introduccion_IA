@@ -1,5 +1,7 @@
 # 🍌 Proyecto 1 — El mono y el banano
 
+**🇨🇴 Español** · [🇬🇧 English](README.en.md)
+
 ![Prolog](https://img.shields.io/badge/Prolog-74283C?style=flat-square&logo=swi-prolog&logoColor=white)
 ![IA](https://img.shields.io/badge/IA-B%C3%BAsqueda_informada-8A2BE2?style=flat-square)
 

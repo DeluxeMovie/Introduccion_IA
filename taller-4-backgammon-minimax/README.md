@@ -1,5 +1,7 @@
 # 🎲 Taller 4 — Backgammon con MIN-MAX
 
+**🇨🇴 Español** · [🇬🇧 English](README.en.md)
+
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Swing](https://img.shields.io/badge/UI-Swing-4285F4?style=flat-square)
 ![IA](https://img.shields.io/badge/IA-MIN--MAX-8A2BE2?style=flat-square)

@@ -1,5 +1,7 @@
 # 🍽️ Proyecto 3 — Propina con lógica difusa
 
+**🇨🇴 Español** · [🇬🇧 English](README.en.md)
+
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![IA](https://img.shields.io/badge/IA-L%C3%B3gica_difusa-8A2BE2?style=flat-square)
 

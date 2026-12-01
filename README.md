@@ -5,6 +5,8 @@
 **Cuatro proyectos de Inteligencia Artificial implementados desde cero, sin librerías de IA.**<br/>
 Pontificia Universidad Javeriana · Ingeniería de Sistemas · Grupo 3
 
+**🇨🇴 Español** · [🇬🇧 English](README.en.md)
+
 ![Prolog](https://img.shields.io/badge/Prolog-74283C?style=for-the-badge&logo=swi-prolog&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
