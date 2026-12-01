@@ -1,0 +1,38 @@
+# Archivo de Variables Lingüísticas - Caso Propina Restaurante
+# Formato por variable:
+#   VARIABLE nombre min max
+#   CONJUNTO nombre tipo a b c [d]
+#
+# Tipo triangular:  a=inicio, b=pico, c=fin
+# Tipo trapezoidal: a=inicio, b=inicio_meseta, c=fin_meseta, d=fin
+
+# -------------------------------------------------------
+# Variable de entrada 1: Calidad del Servicio [0, 10]
+# 5 conjuntos difusos
+# -------------------------------------------------------
+VARIABLE Servicio 0 10
+CONJUNTO Pesimo     trapezoidal 0 0 1 3
+CONJUNTO Malo       triangular  1 3 5
+CONJUNTO Regular    triangular  3 5 7
+CONJUNTO Bueno      triangular  5 7 9
+CONJUNTO Excelente  trapezoidal 7 9 10 10
+
+# -------------------------------------------------------
+# Variable de entrada 2: Calidad de la Comida [0, 10]
+# 5 conjuntos difusos
+# -------------------------------------------------------
+VARIABLE Comida 0 10
+CONJUNTO Horrible   trapezoidal 0 0 1 3
+CONJUNTO Mala       triangular  1 3 5
+CONJUNTO Aceptable  triangular  3 5 7
+CONJUNTO Rica       triangular  5 7 9
+CONJUNTO Deliciosa  trapezoidal 7 9 10 10
+
+# -------------------------------------------------------
+# Variable de salida: Propina [0, 30] (porcentaje)
+# 3 conjuntos difusos
+# -------------------------------------------------------
+VARIABLE Propina 0 30
+CONJUNTO Baja   triangular  0  5  10
+CONJUNTO Media  triangular  10 15  20
+CONJUNTO Alta   triangular  20 25  30

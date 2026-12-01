@@ -1,0 +1,14 @@
+VARIABLE Servicio 0 10
+CONJUNTO Malo       trapezoidal 0 0 2 5
+CONJUNTO Regular    triangular  2 5 8
+CONJUNTO Bueno      trapezoidal 5 8 10 10
+
+VARIABLE Comida 0 10
+CONJUNTO Mala       trapezoidal 0 0 2 5
+CONJUNTO Aceptable  triangular  2 5 8
+CONJUNTO Rica       trapezoidal 5 8 10 10
+
+VARIABLE Propina 0 30
+CONJUNTO Baja   triangular  0  5  10
+CONJUNTO Media  triangular  10 15 20
+CONJUNTO Alta   triangular  20 25 30

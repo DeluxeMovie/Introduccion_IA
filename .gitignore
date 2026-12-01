@@ -1,0 +1,22 @@
+# Compilados
+*.class
+*.exe
+*.o
+*.jar
+out/
+bin/
+output/
+
+# macOS / Windows
+__MACOSX/
+.DS_Store
+._*
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+.classpath
+.project
+.settings/
+*.iml

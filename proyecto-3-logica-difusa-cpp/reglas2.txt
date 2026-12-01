@@ -1,0 +1,9 @@
+Servicio Malo      Comida Mala      Propina Baja
+Servicio Malo      Comida Aceptable Propina Baja
+Servicio Malo      Comida Rica      Propina Media
+Servicio Regular   Comida Mala      Propina Baja
+Servicio Regular   Comida Aceptable Propina Media
+Servicio Regular   Comida Rica      Propina Alta
+Servicio Bueno     Comida Mala      Propina Media
+Servicio Bueno     Comida Aceptable Propina Alta
+Servicio Bueno     Comida Rica      Propina Alta

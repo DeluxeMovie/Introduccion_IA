@@ -1,0 +1,42 @@
+# Archivo de Reglas Difusas - Caso Propina Restaurante
+# Formato por línea:
+#   NombreVar1 Conjunto1 NombreVar2 Conjunto2 NombreVarSalida ConjuntoSalida
+#
+# Lógica: si el servicio y la comida son malos => propina baja
+#         si son mediocres                     => propina media
+#         si son buenos o excelentes           => propina alta
+
+# Servicio Pesimo
+Servicio Pesimo    Comida Horrible   Propina Baja
+Servicio Pesimo    Comida Mala       Propina Baja
+Servicio Pesimo    Comida Aceptable  Propina Baja
+Servicio Pesimo    Comida Rica       Propina Media
+Servicio Pesimo    Comida Deliciosa  Propina Media
+
+# Servicio Malo
+Servicio Malo      Comida Horrible   Propina Baja
+Servicio Malo      Comida Mala       Propina Baja
+Servicio Malo      Comida Aceptable  Propina Media
+Servicio Malo      Comida Rica       Propina Media
+Servicio Malo      Comida Deliciosa  Propina Alta
+
+# Servicio Regular
+Servicio Regular   Comida Horrible   Propina Baja
+Servicio Regular   Comida Mala       Propina Media
+Servicio Regular   Comida Aceptable  Propina Media
+Servicio Regular   Comida Rica       Propina Media
+Servicio Regular   Comida Deliciosa  Propina Alta
+
+# Servicio Bueno
+Servicio Bueno     Comida Horrible   Propina Media
+Servicio Bueno     Comida Mala       Propina Media
+Servicio Bueno     Comida Aceptable  Propina Media
+Servicio Bueno     Comida Rica       Propina Alta
+Servicio Bueno     Comida Deliciosa  Propina Alta
+
+# Servicio Excelente
+Servicio Excelente Comida Horrible   Propina Media
+Servicio Excelente Comida Mala       Propina Alta
+Servicio Excelente Comida Aceptable  Propina Alta
+Servicio Excelente Comida Rica       Propina Alta
+Servicio Excelente Comida Deliciosa  Propina Alta
